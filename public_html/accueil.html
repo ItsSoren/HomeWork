@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <title>Abuja - Nigeria</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="js/libs/bootstrap/css/bootstrap.css" rel="stylesheet" type="text/css"/>
+        <link href="css.css" rel="stylesheet" type="text/css"/>
+    </head>
+<body class="bg-black">
+<img src="images/bg.png" class="position-fixed top-50 start-50 translate-middle min-vw-100 min-vh-100 bg opacity-50" alt="background">
+
+<button type="button" class="btn btn-primary top z-3 position-absolute" data-bs-toggle="modal" data-bs-target="#contactModal">
+  Formulaire
+</button>
+
+<!-- La modale -->
+<div class="modal fade" id="contactModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <!-- Header de la modale -->
+      <div class="modal-header">
+        <h4 class="modal-title">Formulaire de contact</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Corps de la modale -->
+      <div class="modal-body">
+        <form action="https://postmanecho.com/post" method="post">
+
+          <label for="civilite">Civilité *</label><br>
+          <select id="civilite" name="civilite" required>
+            <option value="">Choisir</option>
+            <option value="M">M</option>
+            <option value="Mme">Mme</option>
+            <option value="Mlle">Mlle</option>
+          </select><br><br>
+
+          <label for="nom">Nom *</label><br>
+          <input type="text" id="nom" name="nom" required><br><br>
+
+          <label for="prenom">Prénom *</label><br>
+          <input type="text" id="prenom" name="prenom" required><br><br>
+
+          <label for="email">Adresse e-mail *</label><br>
+          <input type="email" id="email" name="email" required><br><br>
+
+          <label for="telephone">Numéro de téléphone</label><br>
+          <input type="tel" id="telephone" name="telephone"><br><br>
+
+          <label for="date_naissance">Date de naissance</label><br>
+          <input type="date" id="date_naissance" name="date_naissance"><br><br>
+
+          <label>Mode de voyage préféré</label><br>
+          <input type="checkbox" id="voiture" name="voyage[]" value="voiture">
+          <label for="voiture">Voiture</label><br>
+          <input type="checkbox" id="train" name="voyage[]" value="train">
+          <label for="train">Train</label><br>
+          <input type="checkbox" id="avion" name="voyage[]" value="avion">
+          <label for="avion">Avion</label><br>
+          <input type="checkbox" id="velo" name="voyage[]" value="velo">
+          <label for="velo">Vélo</label><br><br>
+
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="4"></textarea><br><br>
+
+          <input type="submit" value="Envoyer" class="btn btn-primary">
+          <input type="reset" value="Effacer" class="btn btn-secondary">
+
+        </form>
+      </div>
+
+      <!-- Footer de la modale -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Fermer</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="js/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+
+<div class="top-2 position-absolute p-5 text-white">
+    <h1>Bienvenue sur le site de la ville <strong>d'Abuja !</strong></h1>
+</div>
+
+<div class="top-3 w-100 position-absolute p-5 text-white text-center">
+
+<p>
+<p class="fs-5">
+Abuja est devenue la capitale fédérale du Nigéria en <strong>1991</strong>, prenant la place de Lagos. Le choix de la situer au centre du pays n’était pas anodin : on voulait une ville <em>neutre</em>, capable de représenter équitablement tous les groupes ethniques du pays.  
+</p>
+
+<ol class="text-start fs-6">
+    <li><strong>Population :</strong> environ 3,6 millions d’habitants</li>
+    <li><strong>Superficie :</strong> 1 769 km²</li>
+    <li><strong>Altitude :</strong> environ 360 mètres au centre-ville</li>
+</ol>
+
+<p class="fs-5">
+Avant ce transfert, la région était surtout occupée par le peuple <em>Gwari (ou Gbagyi)</em>, vivant dans des villages dispersés autour des collines et des rivières. La ville telle qu’on la connaît aujourd’hui a été planifiée dans les années 1980 avec l’aide de spécialistes internationaux, dans l’idée de créer un espace moderne et fonctionnel.
+</p>
+
+<ul class="text-start fs-6">
+    <li><strong>Climat :</strong> tropical avec saison des pluies et saison sèche</li>
+    <li><strong>Langue officielle :</strong> anglais, mais plusieurs langues locales comme le Gwari sont parlées</li>
+    <li><strong>PIB par habitant :</strong> environ 7 000 USD</li>
+</ul>
+
+<p class="fs-5">
+Aujourd’hui, Abuja est une ville bien structurée. Les zones gouvernementales, commerciales et résidentielles sont clairement délimitées. On y trouve le <strong>Palais présidentiel</strong>, l’<strong>Assemblée nationale</strong>, et des lieux religieux emblématiques comme la <strong>Mosquée nationale</strong> ou le <strong>National Christian Centre</strong>. La ville ne se limite pas aux bâtiments : ses monuments naturels, comme <em>Aso Rock</em>, et ses parcs, notamment le <strong>Millennium Park</strong>, contribuent à son charme.
+</p>
+
+<p class="fs-5">
+Abuja reflète à la fois la <strong>modernité</strong> du Nigéria et son héritage culturel. Elle est aujourd’hui au cœur de la politique, de l’économie et de la diplomatie du pays, tout en restant une ville agréable à vivre.
+</p>
+
+</div>
+
+
+
+
+</body>
+</html>
+

@@ -1,0 +1,151 @@
+body{
+    color: grey;
+}
+
+.table-black {
+    --bs-table-color: #fff;
+    --bs-table-bg: #000;
+    --bs-table-border-color: #555;
+    --bs-table-striped-bg: #111;
+    --bs-table-striped-color: #fff;
+    --bs-table-active-bg: #222;
+    --bs-table-active-color: #fff;
+    --bs-table-hover-bg: #333;
+    --bs-table-hover-color: #fff;
+    color: var(--bs-table-color);
+    border-color: var(--bs-table-border-color);
+}
+
+.bg{
+    filter: blur(5px);
+}
+
+
+
+.line:hover{
+    color: red;
+}
+
+.NavBarLink:hover{
+    background-color: dimgray;
+    transition: 0.8s;
+}
+
+.table-responsive {
+    font-size: clamp(12px, 1.2vw, 22px);
+}
+.opacity-90{
+            opacity: 0.9;
+}
+
+@media screen and (max-width: 1119px) {
+    .HEADER{
+        margin:0;
+        height:30px;
+        padding-bottom:15px;
+        opacity: 0.9; 
+    }
+
+    .NAVBAR{
+        top: -10px;
+        width: 200px;
+    }
+
+    .pl-navbar{
+        font-size: 10.5px;
+    }
+
+    .top,.top-2{
+        top: 30px;
+    }
+   .top-3{
+        top: 120px;
+    }
+    .abujamap{
+        top: 261px;
+        background-color:#1e1e1f;
+        left: 6%;
+    }
+
+    .iframe-map{
+        top: 615px;
+        left: 2%;
+        height: 70%;
+        width: 96%;
+        margin-bottom: 50px;
+    }
+
+    .iframe-tableau{
+        top: 205px;
+        left: 2%;
+        width: 96%;
+        height: 70%;
+    }
+        .radius{
+        border-radius: 0px 0px 20px 20px;
+    }
+}
+
+
+@media screen and (min-width: 1120px) {
+    .HEADER{
+        margin:0;
+        height:60px;
+        padding-bottom:20px;
+        opacity: 0.9; 
+    }
+
+    .NAVBAR{
+        top: -11px;
+        width: 460px;
+    }
+
+    .pl-navbar{
+        font-size: 15px;
+    }
+
+    .radius{
+        border-radius: 0px 0px 20px 20px;
+    }
+
+    .top{
+        top: 60px;
+    }
+   .top-3{
+        top: 170px;
+    }
+    .top-2{
+        top: 90px;
+        left: 27%;
+    }
+
+    .abujamap{
+        top: 332px;
+        left: 154px;
+        background-color:#1e1e1f;
+    }
+
+    .iframe-map{
+        top: 216px;
+        left: 730px;
+        width: 1000px;
+        height: 650px;
+
+    }
+
+    .iframe-tableau{
+        top: 270px;
+        left: 13%;
+        width: 75%;
+        height: 602px;
+    }
+}
+
+
+
+
+
+
+
+
+
